@@ -9,7 +9,7 @@ def CLI():
     # inputting the number of qubits loop
     while True:
         try:
-            n = int (input("How many qubits do you want to use? (1-25): "))
+            n = int (input("How many qubits do you want to use? : "))
             if 1 <= n <= 25:
                 break
             else:
