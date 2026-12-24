@@ -45,8 +45,9 @@ python CLI.py
 The program will first display:
 
 ```text
-===Simple Quantum Simulator===
-How many qubits do you want to use? (1-25):
+Simple Quantum Simulator (1-25 qubits)
+This is an educational quantum simulator able to simulate 1-25 qubits and the fundamental quantum gates like Pauli gates and Hadamard gate
+How many qubits do you want to use? :
 ```
 
 Enter the number of qubits you want to work with.
