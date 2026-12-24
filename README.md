@@ -3,18 +3,14 @@
 
 An educational quantum simulator capable of simulating up to 25 qubits. It utilizes statevector simulation, eliminating the need to generate a massive system matrix to manipulate qubits. It supports essential quantum gates, such as Pauli and Hadamard gates, and is designed to be simple to use, allowing students to explore quantum circuits easily.
 
-## Problem It Solves
-
-Many quantum simulators require programming skills and specialized libraries, while simpler graphical tools often support only a limited number of qubits (typically 4-15). This simulator allows users to manipulate qubits through a simple interface, currently supporting up to 25 qubits, with potential for future expansion.
 
 ## Key Features
 
 * **1. Qubit Capacity:** Supports circuits with up to 25 qubits.
 * **2. Supported Quantum Gates:** Supports Hadamard (H), Pauli gates (X and Z), the phase gate (S), and Controlled-NOT (CNOT).
 * **3. Automatic Output:** Automatically prints the statevector (amplitudes for every possible quantum state).
-* **4. Simple Interaction:** Allows users to specify gate symbols and qubit indices without writing conventional code or performing the underlying linear algebra by hand.
-* **5. Offline:** Runs locally without requiring an internet connection.
-
+* **4. Simple Interaction:** Allows users to specify gate symbols and qubit indices without writing conventional code, and runs locally without requiring an internet connection.
+  
 ## Requirements
 
 - Python 3.9 or higher
@@ -124,7 +120,7 @@ Correct:
 
 * **Note 4: Performance**
 
-The program may take minute or two minutes to run if the circuit includes 15 or more qubits because of Python loops. I will try to improve its performance in the coming weeks.
+The program may take minute or two minutes to run if the circuit includes 15 or more qubits because of Python loops. I will try to improve its performance in the future.
 
 ## Testing
 
